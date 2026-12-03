@@ -1,8 +1,8 @@
 class Aidlc < Formula
   desc "Initialize and update AIDLC governance files"
   homepage "https://github.com/shubhangtiwari/aidlc"
-  url "https://github.com/shubhangtiwari/aidlc/archive/refs/tags/aidlc/v0.15.0.tar.gz"
-  sha256 "4d4aa6040ba5187d8efafca3ddd9c096c44e5e050969b600a01f3e943b8b936f"
+  url "https://github.com/shubhangtiwari/aidlc/archive/refs/tags/aidlc/v0.16.0.tar.gz"
+  sha256 "1c13795dd6c32c4612fb62851632129e93cc7bed139ab9d22e21c1232735130b"
   license "MIT"
 
   depends_on "go" => :build
